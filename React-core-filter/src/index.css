@@ -1,0 +1,18 @@
+@import 'tailwindcss';
+
+:root {
+  --text-color: #a8a8a8;
+  --background-color: #16171d;
+}
+
+body{
+  background-color: var(--background-color);
+  color: var(--text-color);
+  display: flex;
+  justify-content: center;
+  align-items: center;  
+  height: 100dvh;
+  margin: 0;
+}
+
+
